@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Tết 2027 - Lắc Quẻ & Nấu Bánh Chưng</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=Charm:wght@400;700&family=JetBrains+Mono:wght@600;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          tetRed: '#9d0208',
+          tetDarkRed: '#640d14',
+          tetGold: '#ffb703',
+          tetOrange: '#fb8500',
+          parchment: '#fdf5e6',
+          wood: '#5c2a06',
+        },
+        fontFamily: {
+          charm: ['Charm', 'cursive'],
+          serifTitle: ['"Playfair Display"', '"Be Vietnam Pro"', 'Georgia', 'serif'],
+          sans: ['"Lora"', '"Be Vietnam Pro"', 'Georgia', 'serif'],
+          num: ['"Be Vietnam Pro"', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+<style>
+body {
+  background: radial-gradient(circle, #f24b59 0%, #bd1420 100%);
+  min-height: 100vh;
+  font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: #fff;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+  opacity: 0.14;
+  pointer-events: none;
+  z-index: 0;
+}
+canvas {
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+input, select, textarea {
+  font-size: 16px !important;
+  font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums;
+}
+.font-heading {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.01em;
+}
+.num-clean {
+  font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.font-classic-num {
+  font-family: 'Playfair Display', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums;
+  font-weight: 700;
+}
+.font-profile-mono {
+  font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.01em;
+}
+.tet-card {
+  background: rgba(78, 6, 12, 0.34);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 195, 45, 0.45);
+  box-shadow: 0 8px 24px rgba(70, 5, 10, 0.25);
+}
+.tet-subcard {
+  background: rgba(68, 5, 10, 0.34);
+  border: 1px solid rgba(255, 195, 45, 0.35);
+}
+.btn-gold-modern {
+  background: linear-gradient(135deg, #ffd166 0%, #ffb703 50%, #fb8500 100%);
+  color: #4a1c04;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(255, 183, 3, 0.35);
+  transition: all 0.2s ease;
+}
+.btn-gold-modern:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 6px 20px rgba(255, 183, 3, 0.5);
+}
+.btn-gold-modern:active {
+  transform: scale(0.96);
+}
+@keyframes smoothShake {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(-3px, -3px, 0) rotate(8deg); }
+  50% { transform: translate3d(3px, 0, 0) rotate(-8deg); }
+  75% { transform: translate3d(-3px, 3px, 0) rotate(6deg); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+}
+.shake-animation {
+  animation: smoothShake 0.4s ease-in-out infinite;
+}
+@keyframes fastPopup {
+  from { transform: scale(0.88); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.animate-popup {
+  animation: fastPopup 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.2) forwards;
+}
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 183, 3, 0.4);
+  border-radius: 10px;
+}
+</style>
+</head>
+<body class="flex flex-col items-center justify-start pb-20 overflow-x-hidden">
+  <audio id="bgMusic" loop autoplay>
+    <source src="https://files.catbox.moe/6rk4ed.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="soundShake">
+    <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="soundWin">
+    <source src="https://actions.google.com/sounds/v1/fireworks/firework_burst.ogg" type="audio/mpeg">
+  </audio>
+  <canvas id="canvasAmbience"></canvas>
+
+  <!-- MÀN HÌNH ĐĂNG KÝ / ĐĂNG NHẬP -->
+  <div id="authScreen" class="relative z-10 w-full max-w-md px-4 pt-8 pb-6 flex flex-col items-center">
+    <div class="mb-4 text-center">
+      <h1 class="font-charm text-4xl font-bold text-tetGold drop-shadow-md">Chạm Xuân 2027</h1>
+      <p class="text-xs text-amber-100/95 mt-2.5 tracking-wide italic">Lắc quẻ đầu năm, nấu bánh chưng, đổi quà rủng rỉnh</p>
+      
+      <div class="mt-4 tet-card rounded-2xl py-2.5 px-4 inline-block">
+        <div class="text-[10px] text-amber-200 uppercase font-bold tracking-widest mb-1">
+          <i class="fa-solid fa-clock text-tetGold mr-1"></i> MỞ SỚM ĐẾN HẾT <span class="num-clean">03/01/2027</span>
+        </div>
+        <div id="countdownTimer" class="num-clean font-bold text-tetGold text-sm tracking-wide">Đang tính thời gian...</div>
+      </div>
+    </div>
+
+    <div class="w-full tet-card rounded-3xl p-6 relative">
+      <div id="authLockOverlay" class="hidden absolute inset-0 bg-[#3d0408]/95 backdrop-blur-lg z-30 rounded-3xl flex flex-col items-center justify-center p-6 text-center border border-tetGold/50 shadow-2xl">
+        <div class="w-14 h-14 rounded-full bg-tetGold/15 border border-tetGold/40 flex items-center justify-center text-2xl text-tetGold mb-3 shadow-inner">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <h3 class="font-heading text-xl font-bold text-tetGold mb-1.5">Hệ thống đang nâng cấp</h3>
+        <p class="text-xs text-amber-100 leading-relaxed mb-4">Hệ thống đang bảo trì. Bạn vui lòng quay lại sau. Rất xin lỗi vì sự bất tiện này.</p>
+        <div id="lockCountdownText" class="num-clean text-xs font-bold text-amber-100 bg-red-950/90 border border-tetGold/45 py-2.5 px-4 rounded-xl shadow">...</div>
+      </div>
+
+      <div class="flex bg-red-950/45 rounded-2xl p-1 mb-6 border border-tetGold/30">
+        <button id="tabRegisterBtn" onclick="switchAuthTab('register')" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition-all btn-gold-modern">Đăng ký</button>
+        <button id="tabLoginBtn" onclick="switchAuthTab('login')" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition-all text-amber-200 hover:text-white">Đăng nhập</button>
+      </div>
+
+      <form id="registerForm" onsubmit="handleRegister(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-amber-100 mb-1.5"><i class="fa-solid fa-user text-tetGold mr-1"></i> Tên Zalo:</label>
+          <input type="text" id="regName" required placeholder="Nhập tên Zalo của bạn..." class="w-full bg-red-950/45 border border-tetGold/40 rounded-xl px-4 py-3 text-white placeholder-amber-200/45 focus:outline-none focus:border-tetGold focus:ring-1 focus:ring-tetGold transition">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-amber-100 mb-1.5"><i class="fa-solid fa-phone text-tetGold mr-1"></i> Số Điện Thoại:</label>
+          <input type="tel" id="regPhone" required placeholder="Nhập 9 hoặc 10 chữ số SĐT..." class="w-full bg-red-950/45 border border-tetGold/40 rounded-xl px-4 py-3 text-white placeholder-amber-200/45 focus:outline-none focus:border-tetGold focus:ring-1 focus:ring-tetGold transition">
+        </div>
+        <button type="submit" id="btnRegSubmit" class="w-full py-3.5 btn-gold-modern rounded-xl text-sm tracking-wide mt-2">
+          <i class="fa-solid fa-user-plus mr-1.5"></i> Đăng ký ngay
+        </button>
+      </form>
+
+      <form id="loginForm" onsubmit="handleLogin(event)" class="space-y-4 hidden">
+        <div>
+          <label class="block text-xs font-semibold text-amber-100 mb-1.5"><i class="fa-solid fa-phone text-tetGold mr-1"></i> Số điện thoại đã đăng ký:</label>
+          <input type="tel" id="loginPhone" required placeholder="Nhập 9 số sau số 0 ..." class="w-full bg-red-950/45 border border-tetGold/40 rounded-xl px-4 py-3 text-white placeholder-amber-200/45 focus:outline-none focus:border-tetGold focus:ring-1 focus:ring-tetGold transition">
+        </div>
+        <button type="submit" id="btnLoginSubmit" class="w-full py-3.5 btn-gold-modern rounded-xl text-sm tracking-wide mt-2">
+          <i class="fa-solid fa-right-to-bracket mr-1.5"></i> Đăng nhập
+        </button>
+      </form>
+      <div id="authMessage" class="mt-4 text-center text-xs font-bold min-h-[20px]"></div>
+    </div>
+  </div>
+
+  <!-- MÀN HÌNH ỨNG DỤNG CHÍNH -->
+  <div id="mainAppScreen" class="relative z-10 w-full max-w-md hidden flex flex-col min-h-screen">
+    <!-- Thanh trạng thái trên cùng -->
+    <div class="sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-[#750b14]/65 border-b border-tetGold/40 backdrop-blur-md shadow-sm">
+      <button onclick="openProfileModal()" class="flex items-center space-x-2 bg-red-950/45 border border-tetGold/45 px-3.5 py-1.5 rounded-full text-xs font-bold hover:bg-tetGold/20 hover:border-tetGold transition">
+        <i class="fa-solid fa-user-circle text-tetGold text-base"></i>
+        <span id="headerZaloName" class="truncate max-w-[110px] text-amber-50">Tài khoản</span>
+      </button>
+      <div class="flex items-center space-x-2.5">
+        <div class="flex items-center space-x-1.5 bg-gradient-to-r from-amber-800/75 to-red-800/75 border border-tetGold/45 px-3.5 py-1.5 rounded-full text-xs font-bold text-tetGold shadow-inner">
+          <i class="fa-solid fa-cube text-tetOrange"></i>
+          <span id="headerBanhChungCount" class="num-clean">0 Bánh</span>
+        </div>
+        <button onclick="toggleMusic()" class="w-8 h-8 rounded-full bg-red-950/45 border border-tetGold/45 text-tetGold hover:bg-tetGold/20 flex items-center justify-center text-sm transition" title="Bật/Tắt nhạc nền">
+          <i id="musicIcon" class="fa-solid fa-music"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Khu vực nội dung các tab -->
+    <div class="flex-1 px-4 py-5 mb-20 overflow-y-auto">
+      
+      <!-- TAB 1: LẮC QUẺ -->
+      <div id="page1" class="tab-page flex flex-col items-center">
+        <h2 class="font-charm text-3xl font-bold text-tetGold mb-2.5 drop-shadow">Lắc Quẻ Nguyên Liệu</h2>
+        <p class="text-xs text-amber-100/90 mb-5 text-center italic">Hái lộc đầu xuân, nhận nguyên liệu nấu bánh chưng</p>
+        
+        <div class="w-full tet-card rounded-2xl px-4 py-3 mb-7 text-center">
+          <div class="flex items-center justify-center gap-1.5 text-xs text-amber-100">
+            <span>Lượt miễn phí hôm nay:</span>
+            <span id="freeSpinsCount" class="num-clean font-bold text-tetGold text-base">10/10</span>
+          </div>
+          <div class="text-[11px] text-amber-200/85 mt-1">
+            Muốn thêm lượt? Sang <span onclick="switchTab(4)" class="underline decoration-tetGold cursor-pointer text-tetGold font-bold hover:text-amber-300">Đổi Thưởng</span> nhé!
+          </div>
+        </div>
+
+        <div class="relative w-36 h-52 mx-auto cursor-pointer my-4" onclick="lacQueNguyenLieu()" id="queContainer">
+          <div class="w-full h-full bg-gradient-to-r from-[#b51d28] via-[#fa4856] to-[#b51d28] rounded-t-lg rounded-b-[45px] border-4 border-[#82141c] shadow-2xl flex items-center justify-center relative overflow-hidden" id="ongQueBody">
+            <div class="absolute top-0 w-full h-6 bg-[#82141c] border-b border-tetGold"></div>
+            <span class="font-charm text-2xl font-bold text-tetGold z-10 drop-shadow">Lắc Quẻ</span>
+          </div>
+        </div>
+        <p class="text-[11px] text-amber-200/80 mt-2 text-center"><i class="fa-solid fa-mobile-screen-button text-tetGold mr-1"></i> Chạm ống quẻ hoặc lắc điện thoại để nhận lộc</p>
+      </div>
+
+      <!-- TAB 2: NẤU BÁNH CHƯNG -->
+      <div id="page2" class="tab-page hidden flex flex-col items-center">
+        <h2 class="font-charm text-3xl font-bold text-tetGold mb-2.5 drop-shadow">Nấu Bánh Chưng</h2>
+        <p class="text-xs text-amber-100/90 mb-5 text-center italic">Gói trọn hương vị Tết cổ truyền</p>
+        
+        <div class="w-full tet-card rounded-2xl p-4 mb-4">
+          <h3 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-3.5 text-center flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-basket-shopping"></i> Kho Nguyên Liệu Của Bạn
+          </h3>
+          <div class="grid grid-cols-3 gap-2.5 text-center text-xs">
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/65lvfm.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Lá dong">
+              <div class="text-[11px] text-amber-100 font-medium">Lá dong</div>
+              <div id="inv_laDong" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/jwane8.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Gạo nếp">
+              <div class="text-[11px] text-amber-100 font-medium">Gạo nếp</div>
+              <div id="inv_gaoNep" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/8turgu.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Thịt ba chỉ">
+              <div class="text-[11px] text-amber-100 font-medium">Thịt ba chỉ</div>
+              <div id="inv_thitBaChi" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/ywdedr.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Đỗ xanh">
+              <div class="text-[11px] text-amber-100 font-medium">Đỗ xanh</div>
+              <div id="inv_doXanh" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/fovg8d.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Dây lạt">
+              <div class="text-[11px] text-amber-100 font-medium">Dây lạt</div>
+              <div id="inv_dayLat" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+            <div class="tet-subcard p-2.5 rounded-xl">
+              <img src="https://files.catbox.moe/at0ld5.jpeg" class="w-11 h-11 mx-auto rounded-lg object-cover mb-1.5 border border-tetGold/25 shadow" alt="Hạt tiêu">
+              <div class="text-[11px] text-amber-100 font-medium">Hạt tiêu</div>
+              <div id="inv_hatTieu" class="font-classic-num text-tetGold text-sm mt-0.5">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full tet-card rounded-2xl p-4 mb-5 text-xs text-amber-100">
+          <div class="font-heading font-bold text-tetGold mb-2.5 text-sm flex items-center gap-1.5">
+            <i class="fa-solid fa-list-check"></i> Công thức gói <span class="num-clean">1</span> Bánh Chưng:
+          </div>
+          <div class="grid grid-cols-2 gap-y-1.5 gap-x-3 text-amber-100/90 pl-1">
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">4</span> Lá dong</div>
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">2</span> Dây lạt</div>
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">2</span> Gạo nếp</div>
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">1</span> Đỗ xanh</div>
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">1</span> Thịt ba chỉ</div>
+            <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tetGold"></span> <span class="num-clean font-semibold text-white">1</span> Hạt tiêu</div>
+          </div>
+        </div>
+
+        <button onclick="nauBanhChung()" class="w-full py-3.5 btn-gold-modern rounded-2xl text-base flex items-center justify-center space-x-2">
+          <i class="fa-solid fa-fire-burner text-lg"></i>
+          <span>Nấu Ngay Bánh Chưng</span>
+        </button>
+
+        <div id="cookingProgressContainer" class="w-full tet-card rounded-2xl p-4 mt-4 hidden">
+          <div class="flex justify-between text-xs font-bold text-tetGold mb-2">
+            <span><i class="fa-solid fa-fire fa-beat text-orange-400 mr-1.5"></i> Đang nổi lửa nấu bánh...</span>
+            <span id="cookingPercent" class="num-clean">0%</span>
+          </div>
+          <div class="w-full bg-red-950/75 h-3.5 rounded-full overflow-hidden border border-tetGold/30 p-0.5">
+            <div id="cookingBar" class="bg-gradient-to-r from-tetGold via-amber-400 to-tetOrange h-full w-0 rounded-full transition-all duration-100"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: TRAO ĐỔI NGUYÊN LIỆU -->
+      <div id="page3" class="tab-page hidden flex flex-col items-center">
+        <h2 class="font-charm text-3xl font-bold text-tetGold mb-2.5 drop-shadow">Trao Đổi Nguyên Liệu</h2>
+        <p class="text-xs text-amber-100/90 mb-5 text-center italic">Tạo yêu cầu trao đổi hoặc bấm đổi trực tiếp từ danh sách công khai</p>
+        
+        <div class="w-full tet-card rounded-2xl p-4 mb-4">
+          <h3 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-3 flex items-center gap-1.5">
+            <i class="fa-solid fa-plus-circle"></i> Tạo Yêu Cầu Trao Đổi
+          </h3>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block text-amber-100 font-semibold mb-1">Tôi cần đổi:</label>
+              <select id="tradeNeed" class="w-full bg-red-950/45 border border-tetGold/40 rounded-xl p-2.5 text-white focus:outline-none focus:border-tetGold">
+                <option value="Lá dong" class="bg-red-950">Lá dong</option>
+                <option value="Gạo nếp" class="bg-red-950">Gạo nếp</option>
+                <option value="Thịt ba chỉ" class="bg-red-950">Thịt ba chỉ (Hiếm)</option>
+                <option value="Đỗ xanh" class="bg-red-950">Đỗ xanh</option>
+                <option value="Dây lạt" class="bg-red-950">Dây lạt</option>
+                <option value="Hạt tiêu" class="bg-red-950">Hạt tiêu</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-amber-100 font-semibold mb-1">Tôi đưa lại:</label>
+              <select id="tradeGive" class="w-full bg-red-950/45 border border-tetGold/40 rounded-xl p-2.5 text-white focus:outline-none focus:border-tetGold">
+                <option value="Lá dong" class="bg-red-950">Lá dong</option>
+                <option value="Gạo nếp" class="bg-red-950">Gạo nếp</option>
+                <option value="Thịt ba chỉ" class="bg-red-950">Thịt ba chỉ</option>
+                <option value="Đỗ xanh" class="bg-red-950">Đỗ xanh</option>
+                <option value="Dây lạt" class="bg-red-950">Dây lạt</option>
+                <option value="Hạt tiêu" class="bg-red-950">Hạt tiêu</option>
+              </select>
+            </div>
+            <button onclick="createTradeOffer()" class="w-full py-3 btn-gold-modern rounded-xl text-xs tracking-wide mt-1">
+              Tạo mã trao đổi (Hiển thị <span class="num-clean">24h</span>)
+            </button>
+          </div>
+        </div>
+
+        <div class="w-full tet-card rounded-2xl p-4 mb-4">
+          <h3 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-3 flex items-center gap-1.5">
+            <i class="fa-solid fa-key"></i> Nhập Mã Riêng Của Bạn Bè
+          </h3>
+          <div class="flex space-x-2">
+            <input type="text" id="inputTradeCode" maxlength="6" placeholder="Nhập mã 6 ký tự..." class="flex-1 bg-red-950/35 border border-tetGold/25 rounded-xl px-3 py-2.5 uppercase text-white/90 placeholder-amber-200/35 tracking-widest text-center font-classic-num focus:outline-none focus:border-tetGold/60 transition">
+            <button onclick="executeTradeByCode()" class="px-4 py-2.5 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi Ngay</button>
+          </div>
+        </div>
+
+        <div class="w-full tet-card rounded-2xl p-4">
+          <h3 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-3 flex items-center justify-between">
+            <span><i class="fa-solid fa-globe mr-1"></i> Yêu Cầu Công Khai</span>
+            <span id="tradeCountBadge" class="num-clean text-[10px] bg-tetGold/20 border border-tetGold/30 text-amber-100 px-2.5 py-0.5 rounded-full">0 yêu cầu</span>
+          </h3>
+          <div id="publicTradesList" class="space-y-2.5 max-h-52 overflow-y-auto text-xs pr-1">
+            <p class="text-center text-amber-200/60 py-4 italic">Chưa có yêu cầu nào được tạo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: ĐỔI THƯỞNG & LƯỢT CHƠI -->
+      <div id="page4" class="tab-page hidden flex flex-col items-center">
+        <h2 class="font-charm text-3xl font-bold text-tetGold mb-2.5 drop-shadow">Đổi Thưởng & Lượt Chơi</h2>
+        <p class="text-xs text-amber-100/90 mb-5 text-center italic">Dùng nguyên liệu và bánh chưng để đổi lượt chơi hoặc quà giá trị</p>
+        
+        <div class="w-full space-y-3">
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold"><span class="num-clean">2</span> Lượt lắc quẻ <span class="text-[10px] text-emerald-300 font-sans font-normal">(Không giới hạn)</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">5 Lá dong</span></div>
+            </div>
+            <button onclick="redeemReward('spin_laDong')" class="px-4 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold"><span class="num-clean">3</span> Lượt lắc quẻ <span class="text-[10px] text-emerald-300 font-sans font-normal">(Không giới hạn)</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">5 Dây lạt</span></div>
+            </div>
+            <button onclick="redeemReward('spin_dayLat')" class="px-4 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold"><span class="num-clean">5</span> Lượt lắc quẻ <span class="text-[10px] text-emerald-300 font-sans font-normal">(Không giới hạn)</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">1 Bánh chưng</span></div>
+            </div>
+            <button onclick="redeemReward('spin_banhChung')" class="px-4 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold">Tiền mặt <span class="num-clean">999đ</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">10</span> Bánh chưng | Còn lại: <b id="stock_cash_999" class="num-clean text-tetGold">20</b><span class="num-clean">/20 (2/TK)</span></div>
+            </div>
+            <button onclick="redeemReward('cash_999')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi quà</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold">Tiền mặt <span class="num-clean">2.027đ</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">20</span> Bánh chưng | Còn lại: <b id="stock_cash_2027" class="num-clean text-tetGold">10</b><span class="num-clean">/10 (1/TK)</span></div>
+            </div>
+            <button onclick="redeemReward('cash_2027')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi quà</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold">Tiền mặt <span class="num-clean">5.000đ</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">30</span> Bánh chưng | Còn lại: <b id="stock_cash_5000" class="num-clean text-tetGold">5</b><span class="num-clean">/5 (1/TK)</span></div>
+            </div>
+            <button onclick="redeemReward('cash_5000')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi quà</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold">Tiền mặt <span class="num-clean">10.000đ</span></div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">50</span> Bánh chưng | Còn lại: <b id="stock_cash_10000" class="num-clean text-tetGold">1</b><span class="num-clean">/1 (1/TK)</span></div>
+            </div>
+            <button onclick="redeemReward('cash_10000')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi quà</button>
+          </div>
+
+          <div class="tet-card rounded-2xl p-3.5 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-heading font-bold text-tetGold">Lịch Tết <span class="num-clean">2027</span> Cao Cấp</div>
+              <div class="text-xs text-amber-100/90 mt-0.5">Cần: <span class="num-clean">70</span> Bánh chưng | Còn lại: <b id="stock_gift_lich" class="num-clean text-tetGold">1</b><span class="num-clean">/1 (1/TK)</span></div>
+            </div>
+            <button onclick="redeemReward('gift_lich')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi quà</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thanh điều hướng dưới cùng -->
+    <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-[#750b14]/75 backdrop-blur-lg border-t border-tetGold/40 flex justify-around py-2.5 px-2 z-50 shadow-[0_-5px_20px_rgba(80,5,10,0.3)]">
+      <button onclick="switchTab(1)" id="navBtn1" class="flex flex-col items-center text-tetGold flex-1 transition">
+        <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+        <span class="text-[11px] mt-1 font-bold">Lắc Quẻ</span>
+      </button>
+      <button onclick="switchTab(2)" id="navBtn2" class="flex flex-col items-center text-amber-200/70 flex-1 transition">
+        <i class="fa-solid fa-fire-burner text-lg"></i>
+        <span class="text-[11px] mt-1 font-bold">Nấu Bánh</span>
+      </button>
+      <button onclick="switchTab(3)" id="navBtn3" class="flex flex-col items-center text-amber-200/70 flex-1 transition">
+        <i class="fa-solid fa-right-left text-lg"></i>
+        <span class="text-[11px] mt-1 font-bold">Đổi Đồ</span>
+      </button>
+      <button onclick="switchTab(4)" id="navBtn4" class="flex flex-col items-center text-amber-200/70 flex-1 transition">
+        <i class="fa-solid fa-gift text-lg"></i>
+        <span class="text-[11px] mt-1 font-bold">Đổi Thưởng</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL TRANG CÁ NHÂN -->
+  <div id="profileModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-gradient-to-b from-[#850d16] to-[#4d050b] border border-tetGold/60 rounded-3xl w-full max-w-md p-6 text-white relative animate-popup shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button onclick="closeProfileModal()" class="absolute top-4 right-5 text-amber-200/80 hover:text-white text-xl transition"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="flex items-center justify-center gap-2 pb-3 mb-4 border-b border-tetGold/40">
+        <i class="fa-solid fa-user text-tetGold text-lg"></i>
+        <h3 class="font-heading text-2xl font-bold text-tetGold text-center tracking-wide">Trang Cá Nhân</h3>
+      </div>
+      
+      <div class="tet-subcard rounded-2xl p-4 mb-4 space-y-2.5 text-xs">
+        <div class="flex justify-between items-center"><span class="text-amber-200/90">Tên Zalo:</span> <span id="profileName" class="font-heading font-bold text-tetGold text-sm">...</span></div>
+        <div class="flex justify-between items-center gap-2"><span class="text-amber-200/90 whitespace-nowrap">Số điện thoại:</span> <span id="profilePhone" class="font-profile-mono text-[11px] font-medium text-amber-100/75 text-right">...</span></div>
+        <div class="flex justify-between items-center gap-2"><span class="text-amber-200/90 whitespace-nowrap">Ngày giờ đăng ký:</span> <span id="profileRegTime" class="font-profile-mono text-[11px] font-normal text-amber-100/75 text-right">...</span></div>
+        <div class="flex justify-between items-center gap-2"><span class="text-amber-200/90 whitespace-nowrap">Đăng nhập gần nhất:</span> <span id="profileLastLogin" class="font-profile-mono text-[11px] font-normal text-amber-100/75 text-right">...</span></div>
+        <div class="flex justify-between items-center border-t border-tetGold/25 pt-2.5"><span class="text-amber-100 font-bold">Số bánh chưng hiện có:</span> <span id="profileBanhCount" class="num-clean font-bold text-tetGold text-base">0</span></div>
+      </div>
+
+      <div class="tet-subcard rounded-2xl p-4 mb-4">
+        <h4 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-2.5 text-center"><i class="fa-solid fa-gift mr-1"></i> Quà Đã Đổi Của Bạn</h4>
+        <div id="profileRedeemedList" class="text-xs text-amber-100 space-y-1.5 text-center">
+          Chưa đổi phần quà nào.
+        </div>
+      </div>
+
+      <div class="tet-subcard rounded-2xl p-4">
+        <h4 class="text-xs font-bold text-tetGold uppercase tracking-wider mb-2.5 text-center"><i class="fa-solid fa-trophy mr-1"></i> Bảng Xếp Hạng Bánh Chưng Của Bạn</h4>
+        <div id="leaderboardContent" class="text-xs text-center py-2 text-amber-100">
+          Đang tải xếp hạng từ Google Sheets...
+        </div>
+      </div>
+      
+      <button onclick="logout()" class="w-full mt-5 py-3 bg-red-950/90 border border-red-500/50 rounded-2xl text-xs font-bold text-red-200 hover:bg-red-900 transition shadow">
+        <i class="fa-solid fa-right-from-bracket mr-1.5"></i> Đăng Xuất Tài Khoản
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL KẾT QUẢ LẮC QUẺ -->
+  <div id="resultModal" class="fixed inset-0 bg-black/85 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-parchment text-wood border-x-8 border-wood rounded-2xl w-full max-w-xs p-6 text-center animate-popup shadow-2xl relative">
+      <div class="pb-2.5 mb-3 border-b border-amber-500/50">
+        <h3 class="font-heading text-2xl font-extrabold text-[#4a0404]" id="resultTitle">Nhận Quà Thành Công!</h3>
+      </div>
+      <p class="text-sm font-medium mb-4 text-wood" id="resultDesc">Bạn nhận được 1 Lá dong</p>
+      <div class="bg-red-950/10 border border-red-900/25 rounded-xl p-3 mb-5 text-left text-xs space-y-1.5">
+        <div><b>Mã phần thưởng:</b> <span id="resCode" class="num-clean text-tetRed font-bold tracking-wider">...</span></div>
+        <div><b>Thời gian:</b> <span id="resTime" class="num-clean text-wood">...</span></div>
+      </div>
+      <button onclick="closeResultModal()" class="w-full py-2.5 bg-tetRed text-white font-bold rounded-full text-xs shadow-lg hover:bg-red-800 transition">Tiếp tục lắc</button>
+    </div>
+  </div>
+
+  <!-- MODAL THÔNG BÁO / XÁC NHẬN -->
+  <div id="alertModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-gradient-to-b from-[#850d16] to-[#4d050b] border border-tetGold/60 rounded-3xl w-full max-w-xs p-6 text-center animate-popup shadow-2xl relative">
+      <div id="alertIcon" class="text-3xl text-tetGold mb-2"><i class="fa-solid fa-circle-question"></i></div>
+      <div class="pb-2 mb-3 border-b border-tetGold/30">
+        <h3 class="font-heading text-xl font-bold text-tetGold" id="alertTitle">Xác Nhận Trao Đổi</h3>
+      </div>
+      <p class="text-xs text-amber-100 mb-6 leading-relaxed" id="alertDesc">Bạn có chắc chắn muốn đổi không?</p>
+      <div id="alertButtons" class="flex space-x-3">
+        <button onclick="closeAlertModal()" class="flex-1 py-2.5 bg-slate-700 hover:bg-slate-600 text-white font-bold rounded-xl text-xs shadow">Hủy</button>
+        <button onclick="closeAlertModal()" class="flex-1 py-2.5 btn-gold-modern rounded-xl text-xs">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz9JFW4MTXOm7aWI-sZLMxw_zcKYPbJqTJxZAE5ILyvbyEL4k-pYtICGXJxqZrOOf1WHg/exec";
+let currentUser = JSON.parse(localStorage.getItem('tet_current_user') || 'null');
+const ITEMS_DEF = {
+  laDong: { name: "Lá dong" },
+  gaoNep: { name: "Gạo nếp" },
+  thitBaChi: { name: "Thịt ba chỉ" },
+  doXanh: { name: "Đỗ xanh" },
+  dayLat: { name: "Dây lạt" },
+  hatTieu: { name: "Hạt tiêu" }
+};
+const REWARD_CONFIG = {
+  cash_999:   { name: "Tiền mặt 999đ", maxGlobal: 20, maxPerUser: 2, requiredBanh: 10 },
+  cash_2027:  { name: "Tiền mặt 2.027đ", maxGlobal: 10, maxPerUser: 1, requiredBanh: 20 },
+  cash_5000:  { name: "Tiền mặt 5.000đ", maxGlobal: 2, maxPerUser: 1, requiredBanh: 30 },
+  cash_10000: { name: "Tiền mặt 10.000đ", maxGlobal: 1, maxPerUser: 1, requiredBanh: 50 },
+  gift_lich:  { name: "Lịch Tết 2027", maxGlobal: 1, maxPerUser: 1, requiredBanh: 70 }
+};
+
+window.addEventListener('DOMContentLoaded', () => {
+  if (currentUser) {
+    checkAndResetDailySpins();
+    showMainApp();
+    loadPublicTrades();
+    fetchRewardStats();
+  } else {
+    showAuthScreen();
+  }
+  animateCanvas();
+  startCountdownTimer();
+  initDeviceShake();
+  setInterval(startCountdownTimer, 1000);
+  setInterval(updateTradeCountdowns, 1000);
+});
+
+function startCountdownTimer() {
+  const startDate = new Date("2026-11-30T00:00:00+07:00").getTime();
+  const targetDate = new Date("2027-01-04T00:00:00+07:00").getTime();
+  const now = new Date().getTime();
+  const lockOverlay = document.getElementById('authLockOverlay');
+  const lockText = document.getElementById('lockCountdownText');
+
+  if (now < startDate) {
+    if (lockOverlay) lockOverlay.classList.remove('hidden');
+    const diffStart = startDate - now;
+    const d = Math.floor(diffStart / (1000 * 60 * 60 * 24));
+    const h = Math.floor((diffStart % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const m = Math.floor((diffStart % (1000 * 60 * 60)) / (1000 * 60));
+    const s = Math.floor((diffStart % (1000 * 60)) / 1000);
+    if (lockText) lockText.innerText = `Mở cửa sau: ${d} ngày ${h} giờ ${m} phút ${s} giây`;
+  } else {
+    if (lockOverlay) lockOverlay.classList.add('hidden');
+  }
+
+  const diff = targetDate - now;
+  const el = document.getElementById('countdownTimer');
+  if (!el) return;
+  if (diff <= 0) {
+    el.innerText = "Đã kết thúc thời gian mở sớm";
+    return;
+  }
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+  el.innerText = `${days} ngày ${hours} giờ ${minutes} phút ${seconds} giây`;
+}
+
+function getFormattedDateTime() {
+  const now = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())} - ${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()}`;
+}
+
+function getTodayDateString() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+}
+
+function normalizePhone(phoneStr) {
+  let cleaned = phoneStr.replace(/\D/g, '');
+  if (cleaned.length === 10 && cleaned.startsWith('0')) {
+    return cleaned.substring(1);
+  }
+  if (cleaned.length === 9) {
+    return cleaned;
+  }
+  return null;
+}
+
+function switchAuthTab(tab) {
+  const regForm = document.getElementById('registerForm');
+  const logForm = document.getElementById('loginForm');
+  const regBtn = document.getElementById('tabRegisterBtn');
+  const logBtn = document.getElementById('tabLoginBtn');
+  document.getElementById('authMessage').innerText = "";
+
+  if (tab === 'register') {
+    regForm.classList.remove('hidden');
+    logForm.classList.add('hidden');
+    regBtn.className = "flex-1 py-2.5 text-sm font-bold rounded-xl transition-all btn-gold-modern";
+    logBtn.className = "flex-1 py-2.5 text-sm font-bold rounded-xl transition-all text-amber-200 hover:text-white";
+  } else {
+    logForm.classList.remove('hidden');
+    regForm.classList.add('hidden');
+    logBtn.className = "flex-1 py-2.5 text-sm font-bold rounded-xl transition-all btn-gold-modern";
+    regBtn.className = "flex-1 py-2.5 text-sm font-bold rounded-xl transition-all text-amber-200 hover:text-white";
+  }
+}
+
+async function handleRegister(e) {
+  e.preventDefault();
+  const startDate = new Date("2026-11-30T00:00:00+07:00").getTime();
+  if (new Date().getTime() < startDate) {
+    showAlert("Thông báo", "Hệ thống đang bảo trì. Bạn vui lòng quay lại sau. Rất xin lỗi vì sự bất tiện này.");
+    return;
+  }
+  const name = document.getElementById('regName').value.trim();
+  const rawPhone = document.getElementById('regPhone').value.trim();
+  const msgEl = document.getElementById('authMessage');
+  const btn = document.getElementById('btnRegSubmit');
+
+  const normPhone = normalizePhone(rawPhone);
+  if (!normPhone) {
+    msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+    msgEl.innerText = "Số điện thoại phải là 9 hoặc 10 chữ số (bắt đầu bằng 0)!";
+    return;
+  }
+
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Đang kiểm tra dữ liệu...';
+  msgEl.innerText = "";
+
+  try {
+    const res = await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "checkPhone", phone: normPhone })
+    });
+    const data = await res.json();
+    if (data.exists) {
+      msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+      msgEl.innerText = "Số điện thoại này đã được đăng ký! Vui lòng chuyển sang tab Đăng nhập.";
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-user-plus mr-1.5"></i> Đăng ký ngay';
+      return;
+    }
+
+    const nowStr = getFormattedDateTime();
+    const newUser = {
+      name: name,
+      phone: normPhone,
+      displayPhone: "0" + normPhone,
+      regTime: nowStr,
+      lastLogin: nowStr,
+      freeSpins: 10,
+      lastSpinDate: getTodayDateString(),
+      banhChung: 0,
+      inventory: { laDong: 0, gaoNep: 0, thitBaChi: 0, doXanh: 0, dayLat: 0, hatTieu: 0 },
+      redeemedRewards: []
+    };
+
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "register", user: newUser })
+    });
+
+    currentUser = newUser;
+    localStorage.setItem('tet_current_user', JSON.stringify(currentUser));
+    showMainApp();
+    loadPublicTrades();
+    fetchRewardStats();
+  } catch (err) {
+    msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+    msgEl.innerText = "Lỗi kết nối máy chủ Google Sheets!";
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="fa-solid fa-user-plus mr-1.5"></i> Đăng ký ngay';
+  }
+}
+
+async function handleLogin(e) {
+  e.preventDefault();
+  const startDate = new Date("2026-11-30T00:00:00+07:00").getTime();
+  if (new Date().getTime() < startDate) {
+    showAlert("Thông báo", "Hệ thống đang bảo trì. Bạn vui lòng quay lại sau. Rất xin lỗi vì sự bất tiện này.");
+    return;
+  }
+  const rawPhone = document.getElementById('loginPhone').value.trim();
+  const msgEl = document.getElementById('authMessage');
+  const btn = document.getElementById('btnLoginSubmit');
+
+  const normPhone = normalizePhone(rawPhone);
+  if (!normPhone) {
+    msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+    msgEl.innerText = "Vui lòng nhập đúng 9 hoặc 10 chữ số SĐT!";
+    return;
+  }
+
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Đang đăng nhập...';
+  msgEl.innerText = "";
+
+  try {
+    const res = await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "login", phone: normPhone, lastLogin: getFormattedDateTime() })
+    });
+    const data = await res.json();
+    if (!data.success) {
+      msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+      msgEl.innerText = "Số điện thoại chưa được đăng ký!";
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-right-to-bracket mr-1.5"></i> Đăng nhập';
+      return;
+    }
+
+    currentUser = data.user;
+    if (!currentUser.redeemedRewards) currentUser.redeemedRewards = [];
+    checkAndResetDailySpins();
+    localStorage.setItem('tet_current_user', JSON.stringify(currentUser));
+    showMainApp();
+    loadPublicTrades();
+    fetchRewardStats();
+  } catch (err) {
+    msgEl.className = "mt-4 text-center text-xs font-bold text-red-300";
+    msgEl.innerText = "Lỗi kết nối máy chủ Google Sheets!";
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="fa-solid fa-right-to-bracket mr-1.5"></i> Đăng nhập';
+  }
+}
+
+function logout() {
+  localStorage.removeItem('tet_current_user');
+  currentUser = null;
+  closeProfileModal();
+  showAuthScreen();
+}
+
+function showAuthScreen() {
+  document.getElementById('authScreen').classList.remove('hidden');
+  document.getElementById('mainAppScreen').classList.add('hidden');
+}
+
+function showMainApp() {
+  document.getElementById('authScreen').classList.add('hidden');
+  document.getElementById('mainAppScreen').classList.remove('hidden');
+  updateUserDataUI();
+  switchTab(1);
+}
+
+function checkAndResetDailySpins() {
+  if (!currentUser) return;
+  const today = getTodayDateString();
+  if (currentUser.lastSpinDate !== today) {
+    currentUser.freeSpins = Math.max(currentUser.freeSpins, 10);
+    currentUser.lastSpinDate = today;
+    saveUserToCloud();
+  }
+}
+
+function updateUserDataUI() {
+  if (!currentUser) return;
+  document.getElementById('headerZaloName').innerText = currentUser.name;
+  document.getElementById('headerBanhChungCount').innerText = `${currentUser.banhChung} Bánh`;
+  document.getElementById('freeSpinsCount').innerText = `${currentUser.freeSpins}/10`;
+
+  const inv = currentUser.inventory;
+  document.getElementById('inv_laDong').innerText = inv.laDong || 0;
+  document.getElementById('inv_gaoNep').innerText = inv.gaoNep || 0;
+  document.getElementById('inv_thitBaChi').innerText = inv.thitBaChi || 0;
+  document.getElementById('inv_doXanh').innerText = inv.doXanh || 0;
+  document.getElementById('inv_dayLat').innerText = inv.dayLat || 0;
+  document.getElementById('inv_hatTieu').innerText = inv.hatTieu || 0;
+
+  localStorage.setItem('tet_current_user', JSON.stringify(currentUser));
+}
+
+function saveUserToCloud() {
+  if (!currentUser) return;
+  localStorage.setItem('tet_current_user', JSON.stringify(currentUser));
+  fetch(SCRIPT_URL, {
+    method: "POST",
+    body: JSON.stringify({ action: "syncUser", user: currentUser })
+  }).catch(() => {});
+}
+
+function switchTab(tabIndex) {
+  for (let i = 1; i <= 4; i++) {
+    document.getElementById(`page${i}`).classList.add('hidden');
+    const btn = document.getElementById(`navBtn${i}`);
+    btn.classList.remove('text-tetGold');
+    btn.classList.add('text-amber-200/70');
+  }
+  document.getElementById(`page${tabIndex}`).classList.remove('hidden');
+  const activeBtn = document.getElementById(`navBtn${tabIndex}`);
+  activeBtn.classList.remove('text-amber-200/70');
+  activeBtn.classList.add('text-tetGold');
+  if (tabIndex === 3) loadPublicTrades();
+  if (tabIndex === 4) fetchRewardStats();
+}
+
+let isShaking = false;
+let shakeListenerActive = false;
+let lastDeviceShakeTime = 0;
+
+function initDeviceShake() {
+  if (typeof window === 'undefined' || !('DeviceMotionEvent' in window)) return;
+  if (typeof DeviceMotionEvent.requestPermission === 'function') {
+    const autoRequestMotion = async () => {
+      if (shakeListenerActive) return;
+      try {
+        const res = await DeviceMotionEvent.requestPermission();
+        if (res === 'granted') {
+          startMotionListener();
+        }
+      } catch (e) {}
+    };
+    document.addEventListener('touchstart', autoRequestMotion, { once: true, passive: true });
+    document.addEventListener('click', autoRequestMotion, { once: true, passive: true });
+  } else {
+    startMotionListener();
+  }
+}
+
+function startMotionListener() {
+  if (shakeListenerActive) return;
+  shakeListenerActive = true;
+  let lastX = null, lastY = null, lastZ = null;
+  window.addEventListener('devicemotion', (event) => {
+    const acc = event.accelerationIncludingGravity || event.acceleration;
+    if (!acc || acc.x === null) return;
+    if (lastX !== null) {
+      const delta = Math.abs(acc.x - lastX) + Math.abs(acc.y - lastY) + Math.abs(acc.z - lastZ);
+      if (delta > 28) {
+        const now = Date.now();
+        const page1 = document.getElementById('page1');
+        const mainApp = document.getElementById('mainAppScreen');
+        const resModal = document.getElementById('resultModal');
+        const alertModal = document.getElementById('alertModal');
+        const isPage1Visible = mainApp && !mainApp.classList.contains('hidden') && page1 && !page1.classList.contains('hidden');
+        const isModalClosed = (!resModal || resModal.classList.contains('hidden')) && (!alertModal || alertModal.classList.contains('hidden'));
+        if (isPage1Visible && isModalClosed && !isShaking && now - lastDeviceShakeTime > 1200) {
+          lastDeviceShakeTime = now;
+          if (navigator.vibrate) {
+            try { navigator.vibrate([80, 40, 80]); } catch (e) {}
+          }
+          lacQueNguyenLieu();
+        }
+      }
+    }
+    lastX = acc.x;
+    lastY = acc.y;
+    lastZ = acc.z;
+  }, { passive: true });
+}
+
+function lacQueNguyenLieu() {
+  if (isShaking) return;
+  if (!currentUser) return;
+
+  checkAndResetDailySpins();
+  if (currentUser.freeSpins <= 0) {
+    showAlert("Hết lượt lắc!", "Bạn đã dùng hết lượt hôm nay. Hãy sang mục Đổi Thưởng để đổi thêm lượt nhé!");
+    return;
+  }
+
+  isShaking = true;
+  currentUser.freeSpins -= 1;
+  updateUserDataUI();
+
+  const soundShake = document.getElementById('soundShake');
+  if (soundShake) {
+    soundShake.currentTime = 0;
+    soundShake.play().catch(() => {});
+  }
+
+  const container = document.getElementById('queContainer');
+  container.classList.add('shake-animation');
+
+  setTimeout(() => {
+    container.classList.remove('shake-animation');
+    isShaking = false;
+
+    const soundWin = document.getElementById('soundWin');
+    if (soundWin) {
+      soundWin.currentTime = 0;
+      soundWin.play().catch(() => {});
+    }
+
+    const rand = Math.random();
+    let wonItemKey = 'laDong';
+    let wonItemName = 'Lá dong';
+    if (rand < 0.05) {
+      wonItemKey = 'thitBaChi'; wonItemName = 'Thịt ba chỉ (Hiếm!)';
+    } else if (rand < 0.15) {
+      wonItemKey = 'doXanh'; wonItemName = 'Đỗ xanh';
+    } else if (rand < 0.35) {
+      wonItemKey = 'dayLat'; wonItemName = 'Dây lạt';
+    } else if (rand < 0.50) {
+      wonItemKey = 'hatTieu'; wonItemName = 'Hạt tiêu';
+    } else if (rand < 0.65) {
+      wonItemKey = 'gaoNep'; wonItemName = 'Gạo nếp';
+    } else {
+      wonItemKey = 'laDong'; wonItemName = 'Lá dong';
+    }
+
+    if (wonItemKey === 'thitBaChi') {
+      launchFireworks();
+    }
+
+    currentUser.inventory[wonItemKey] = (currentUser.inventory[wonItemKey] || 0) + 1;
+    updateUserDataUI();
+    saveUserToCloud();
+
+    const code = "NL" + Math.floor(100000 + Math.random() * 900000);
+    const timeNow = getFormattedDateTime();
+
+    document.getElementById('resultTitle').innerText = "Nhận Nguyên Liệu!";
+    document.getElementById('resultDesc').innerHTML = `Chúc mừng bạn lắc được:<br><b class="text-lg text-tetRed">${wonItemName}</b>`;
+    document.getElementById('resCode').innerText = code;
+    document.getElementById('resTime').innerText = timeNow;
+    document.getElementById('resultModal').classList.remove('hidden');
+
+    fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({
+        action: "logSpin",
+        phone: currentUser.phone,
+        name: currentUser.name,
+        item: wonItemName,
+        code: code,
+        time: timeNow
+      })
+    }).catch(() => {});
+
+  }, 1500);
+}
+
+function closeResultModal() {
+  document.getElementById('resultModal').classList.add('hidden');
+}
+
+function nauBanhChung() {
+  const inv = currentUser.inventory;
+  if ((inv.laDong || 0) < 4 || (inv.gaoNep || 0) < 2 || (inv.thitBaChi || 0) < 1 ||
+      (inv.doXanh || 0) < 1 || (inv.dayLat || 0) < 2 || (inv.hatTieu || 0) < 1) {
+    showAlert("Thiếu nguyên liệu!", "Bạn chưa đủ nguyên liệu theo công thức (4 Lá dong, 2 Gạo nếp, 1 Thịt ba chỉ, 1 Đỗ xanh, 2 Dây lạt, 1 Hạt tiêu) để nấu bánh chưng!");
+    return;
+  }
+
+  inv.laDong -= 4;
+  inv.gaoNep -= 2;
+  inv.thitBaChi -= 1;
+  inv.doXanh -= 1;
+  inv.dayLat -= 2;
+  inv.hatTieu -= 1;
+  updateUserDataUI();
+
+  const progContainer = document.getElementById('cookingProgressContainer');
+  const progBar = document.getElementById('cookingBar');
+  const progText = document.getElementById('cookingPercent');
+  progContainer.classList.remove('hidden');
+  
+  let percent = 0;
+  const interval = setInterval(() => {
+    percent += 5;
+    progBar.style.width = percent + "%";
+    progText.innerText = percent + "%";
+    if (percent >= 100) {
+      clearInterval(interval);
+      setTimeout(() => {
+        progContainer.classList.add('hidden');
+        progBar.style.width = "0%";
+        currentUser.banhChung += 1;
+        updateUserDataUI();
+        saveUserToCloud();
+        showAlert("Nấu Bánh Thành Công!", "Chúc mừng! Bạn đã nấu thành công 1 chiếc Bánh Chưng thơm ngon!");
+      }, 300);
+    }
+  }, 100);
+}
+
+let cachedTrades = [];
+
+function getItemKeyByName(name) {
+  for (let k in ITEMS_DEF) {
+    if (ITEMS_DEF[k].name === name) return k;
+  }
+  return null;
+}
+
+function resolveTradeExpiry(trade) {
+  if (trade.expiry && !isNaN(Number(trade.expiry))) {
+    return Number(trade.expiry);
+  }
+  if (trade.time && typeof trade.time === 'string') {
+    const match = trade.time.match(/(\d{2}):(\d{2}):(\d{2})\s*-\s*(\d{2})\/(\d{2})\/(\d{4})/);
+    if (match) {
+      const [, hh, mm, ss, dd, mo, yyyy] = match;
+      const parsed = new Date(`${yyyy}-${mo}-${dd}T${hh}:${mm}:${ss}+07:00`).getTime();
+      if (!isNaN(parsed)) {
+        return parsed + 24 * 60 * 60 * 1000;
+      }
+    }
+  }
+  return Date.now() + 24 * 60 * 60 * 1000;
+}
+
+function formatTradeRemaining(expiryMs) {
+  const diff = Number(expiryMs) - Date.now();
+  if (diff <= 0) return "00:00:00";
+  const hours = Math.floor(diff / (1000 * 60 * 60));
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+}
+
+function updateTradeCountdowns() {
+  const now = Date.now();
+  let hasNewlyExpired = false;
+
+  document.querySelectorAll('.trade-countdown').forEach(el => {
+    const expiry = Number(el.getAttribute('data-expiry'));
+    if (!expiry) return;
+    if (expiry <= now) {
+      hasNewlyExpired = true;
+    } else {
+      el.innerText = formatTradeRemaining(expiry);
+    }
+  });
+
+  if (hasNewlyExpired && cachedTrades.length > 0) {
+    renderPublicTrades();
+  }
+}
+
+async function createTradeOffer() {
+  const needName = document.getElementById('tradeNeed').value;
+  const giveName = document.getElementById('tradeGive').value;
+  if (needName === giveName) {
+    showAlert("Lỗi chọn đồ", "Nguyên liệu cần đổi và nguyên liệu đưa lại không được trùng nhau!");
+    return;
+  }
+
+  const giveKey = getItemKeyByName(giveName);
+  if ((currentUser.inventory[giveKey] || 0) < 1) {
+    showAlert("Không đủ nguyên liệu", `Bạn không có ${giveName} trong kho để đưa lại cho người khác!`);
+    return;
+  }
+
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  let code = "";
+  for (let i = 0; i < 6; i++) code += chars.charAt(Math.floor(Math.random() * chars.length));
+
+  const offer = {
+    code: code,
+    creatorPhone: currentUser.phone,
+    creatorName: currentUser.name,
+    need: needName,
+    give: giveName,
+    time: getFormattedDateTime(),
+    expiry: Date.now() + 24 * 60 * 60 * 1000
+  };
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "createTrade", trade: offer })
+    });
+    showAlert("Tạo Mã Thành Công!", `Mã trao đổi của bạn là: <b class="num-clean text-xl text-tetGold tracking-widest">${code}</b><br>Yêu cầu đã được đưa lên danh sách công khai và có hiệu lực trong 24h!`);
+    loadPublicTrades();
+  } catch (e) {
+    showAlert("Lỗi", "Không thể tạo mã trao đổi lúc này.");
+  }
+}
+
+async function loadPublicTrades() {
+  const listEl = document.getElementById('publicTradesList');
+  try {
+    const res = await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "getTrades" })
+    });
+    const data = await res.json();
+    cachedTrades = (data.trades || []).map(t => ({
+      ...t,
+      expiry: resolveTradeExpiry(t)
+    }));
+    renderPublicTrades();
+  } catch (e) {
+    listEl.innerHTML = '<p class="text-center text-red-300 py-2">Không tải được danh sách trao đổi.</p>';
+  }
+}
+
+function renderPublicTrades() {
+  const listEl = document.getElementById('publicTradesList');
+  const badgeEl = document.getElementById('tradeCountBadge');
+  const now = Date.now();
+  const activeTrades = cachedTrades.filter(t => t.expiry > now);
+
+  if (badgeEl) badgeEl.innerText = `${activeTrades.length} yêu cầu`;
+
+  if (activeTrades.length === 0) {
+    listEl.innerHTML = '<p class="text-center text-amber-200/60 py-4 italic">Chưa có yêu cầu công khai nào.</p>';
+    return;
+  }
+
+  let html = "";
+  activeTrades.forEach(t => {
+    const isMine = (t.creatorPhone === currentUser.phone);
+    const remainStr = formatTradeRemaining(t.expiry);
+    html += `
+      <div class="tet-subcard p-3 rounded-xl flex justify-between items-center gap-2 transition hover:border-tetGold/50">
+        <div>
+          <div class="font-heading font-bold text-tetGold text-sm">${t.creatorName} ${isMine ? '<span class="text-[10px] font-sans text-amber-200 font-normal">(Của bạn)</span>' : ''}</div>
+          <div class="text-amber-100 mt-0.5">Cần: <b class="text-white">${t.need}</b> | Đưa: <b class="text-white">${t.give}</b></div>
+          <div class="text-[11px] text-amber-200/90 mt-1 flex items-center gap-1">
+            <i class="fa-regular fa-clock text-tetGold"></i>
+            <span>Còn lại:</span>
+            <span class="trade-countdown num-clean font-bold text-tetGold" data-expiry="${t.expiry}">${remainStr}</span>
+          </div>
+        </div>
+        ${!isMine ? `<button onclick="confirmExecuteTrade('${t.code}')" class="px-3.5 py-2 btn-gold-modern rounded-xl text-xs whitespace-nowrap">Đổi ngay</button>` : ''}
+      </div>
+    `;
+  });
+  listEl.innerHTML = html;
+}
+
+function executeTradeByCode() {
+  const code = document.getElementById('inputTradeCode').value.trim().toUpperCase();
+  if (!code || code.length < 6) {
+    showAlert("Mã không hợp lệ", "Vui lòng nhập đủ 6 ký tự mã trao đổi!");
+    return;
+  }
+  confirmExecuteTrade(code);
+}
+
+function confirmExecuteTrade(code) {
+  const trade = cachedTrades.find(t => t.code === code);
+  if (!trade) {
+    showAlert("Không tìm thấy mã", "Mã trao đổi không tồn tại, đã có người đổi trước hoặc đã hết hạn 24h!");
+    return;
+  }
+  if (trade.expiry && trade.expiry <= Date.now()) {
+    renderPublicTrades();
+    showAlert("Yêu cầu đã hết hạn", "Yêu cầu trao đổi này đã hết thời hạn 24h và tự động bị ẩn.");
+    return;
+  }
+  if (trade.creatorPhone === currentUser.phone) {
+    showAlert("Không thể tự đổi", "Bạn không thể tự trao đổi với yêu cầu của chính mình!");
+    return;
+  }
+
+  const needKey = getItemKeyByName(trade.need);
+  if ((currentUser.inventory[needKey] || 0) < 1) {
+    showAlert("Thiếu nguyên liệu", `Người tạo cần <b>${trade.need}</b> nhưng kho của bạn hiện không có!`);
+    return;
+  }
+
+  showConfirm(
+    "Xác Nhận Trao Đổi",
+    `Bạn sẽ đưa <b>1 ${trade.need}</b> cho <b>${trade.creatorName}</b> và nhận lại <b>1 ${trade.give}</b>. Đồng ý chứ?`,
+    async () => {
+      try {
+        const res = await fetch(SCRIPT_URL, {
+          method: "POST",
+          body: JSON.stringify({
+            action: "executeTrade",
+            code: code,
+            acceptorPhone: currentUser.phone,
+            acceptorName: currentUser.name
+          })
+        });
+        const data = await res.json();
+        if (!data.success) {
+          showAlert("Giao dịch thất bại", data.message || "Mã này vừa có người khác đổi xong!");
+          loadPublicTrades();
+          return;
+        }
+
+        const giveKey = getItemKeyByName(trade.give);
+        currentUser.inventory[needKey] -= 1;
+        currentUser.inventory[giveKey] = (currentUser.inventory[giveKey] || 0) + 1;
+        updateUserDataUI();
+        saveUserToCloud();
+        loadPublicTrades();
+        document.getElementById('inputTradeCode').value = "";
+        showAlert("Trao Đổi Thành Công!", `Bạn đã nhận được <b>1 ${trade.give}</b> từ ${trade.creatorName}!`);
+      } catch (e) {
+        showAlert("Lỗi kết nối", "Không thể hoàn tất giao dịch lúc này.");
+      }
+    }
+  );
+}
+
+let globalRewardCounts = {};
+
+async function fetchRewardStats() {
+  try {
+    const res = await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "getRewardStats", phone: currentUser.phone })
+    });
+    const data = await res.json();
+    if (data.success) {
+      globalRewardCounts = data.globalCounts || {};
+      if (data.userRewards) {
+        currentUser.redeemedRewards = data.userRewards;
+        localStorage.setItem('tet_current_user', JSON.stringify(currentUser));
+      }
+      updateRewardStockUI();
+    }
+  } catch (e) {}
+}
+
+function updateRewardStockUI() {
+  for (let key in REWARD_CONFIG) {
+    const cfg = REWARD_CONFIG[key];
+    const used = globalRewardCounts[key] || 0;
+    const rem = Math.max(0, cfg.maxGlobal - used);
+    const el = document.getElementById(`stock_${key}`);
+    if (el) el.innerText = rem;
+  }
+}
+
+async function redeemReward(type) {
+  const inv = currentUser.inventory;
+  if (type === 'spin_laDong') {
+    if ((inv.laDong || 0) < 5) return showAlert("Không đủ Lá dong", "Bạn cần ít nhất 5 Lá dong để đổi 2 lượt lắc quẻ!");
+    showConfirm(
+      "Xác Nhận Đổi Lượt Chơi",
+      "Bạn có chắc chắn muốn dùng <b>5 Lá dong</b> để đổi lấy <b>2 lượt lắc quẻ</b> không?",
+      () => {
+        if ((currentUser.inventory.laDong || 0) < 5) return showAlert("Không đủ Lá dong", "Số lượng Lá dong không đủ!");
+        currentUser.inventory.laDong -= 5;
+        currentUser.freeSpins += 2;
+        updateUserDataUI();
+        saveUserToCloud();
+        showAlert("Đổi Thành Công!", "Bạn đã nhận được +2 lượt lắc quẻ!");
+      }
+    );
+    return;
+  }
+  if (type === 'spin_dayLat') {
+    if ((inv.dayLat || 0) < 5) return showAlert("Không đủ Dây lạt", "Bạn cần ít nhất 5 Dây lạt để đổi 3 lượt lắc quẻ!");
+    showConfirm(
+      "Xác Nhận Đổi Lượt Chơi",
+      "Bạn có chắc chắn muốn dùng <b>5 Dây lạt</b> để đổi lấy <b>3 lượt lắc quẻ</b> không?",
+      () => {
+        if ((currentUser.inventory.dayLat || 0) < 5) return showAlert("Không đủ Dây lạt", "Số lượng Dây lạt không đủ!");
+        currentUser.inventory.dayLat -= 5;
+        currentUser.freeSpins += 3;
+        updateUserDataUI();
+        saveUserToCloud();
+        showAlert("Đổi Thành Công!", "Bạn đã nhận được +3 lượt lắc quẻ!");
+      }
+    );
+    return;
+  }
+  if (type === 'spin_banhChung') {
+    if (currentUser.banhChung < 1) return showAlert("Không đủ Bánh chưng", "Bạn cần ít nhất 1 Bánh chưng để đổi 5 lượt lắc quẻ!");
+    showConfirm(
+      "Xác Nhận Đổi Lượt Chơi",
+      "Bạn có chắc chắn muốn dùng <b>1 Bánh chưng</b> để đổi lấy <b>5 lượt lắc quẻ</b> không?",
+      () => {
+        if (currentUser.banhChung < 1) return showAlert("Không đủ Bánh chưng", "Số lượng Bánh chưng không đủ!");
+        currentUser.banhChung -= 1;
+        currentUser.freeSpins += 5;
+        updateUserDataUI();
+        saveUserToCloud();
+        showAlert("Đổi Thành Công!", "Bạn đã nhận được +5 lượt lắc quẻ!");
+      }
+    );
+    return;
+  }
+
+  const cfg = REWARD_CONFIG[type];
+  if (!cfg) return;
+
+  if (currentUser.banhChung < cfg.requiredBanh) {
+    return showAlert("Chưa đủ Bánh Chưng", `Bạn cần đủ ${cfg.requiredBanh} Bánh Chưng để đổi phần quà này!`);
+  }
+
+  const userCount = (currentUser.redeemedRewards || []).filter(r => r.type === type).length;
+  if (userCount >= cfg.maxPerUser) {
+    return showAlert("Đạt giới hạn tài khoản", `Mỗi tài khoản chỉ được đổi tối đa ${cfg.maxPerUser} lần phần quà ${cfg.name}!`);
+  }
+
+  const globalUsed = globalRewardCounts[type] || 0;
+  if (globalUsed >= cfg.maxGlobal) {
+    return showAlert("Hết quà!", `Phần quà ${cfg.name} đã được đổi hết toàn hệ thống!`);
+  }
+
+  showConfirm(
+    "Xác Nhận Đổi Quà",
+    `Bạn có chắc chắn muốn dùng <b>${cfg.requiredBanh} Bánh chưng</b> để đổi lấy phần quà <b>${cfg.name}</b> không?`,
+    async () => {
+      if (currentUser.banhChung < cfg.requiredBanh) {
+        return showAlert("Chưa đủ Bánh Chưng", `Bạn cần đủ ${cfg.requiredBanh} Bánh Chưng để đổi phần quà này!`);
+      }
+
+      const giftCode = "QT27-" + Math.floor(10000 + Math.random() * 90000);
+      const timeNow = getFormattedDateTime();
+
+      try {
+        const res = await fetch(SCRIPT_URL, {
+          method: "POST",
+          body: JSON.stringify({
+            action: "redeemGift",
+            phone: currentUser.phone,
+            name: currentUser.name,
+            rewardType: type,
+            rewardName: cfg.name,
+            giftCode: giftCode,
+            time: timeNow,
+            maxGlobal: cfg.maxGlobal,
+            maxPerUser: cfg.maxPerUser
+          })
+        });
+        const data = await res.json();
+        if (!data.success) {
+          showAlert("Không thể đổi quà", data.message || "Quà đã hết hoặc bạn đã đạt giới hạn!");
+          fetchRewardStats();
+          return;
+        }
+
+        currentUser.banhChung -= cfg.requiredBanh;
+        if (!currentUser.redeemedRewards) currentUser.redeemedRewards = [];
+        currentUser.redeemedRewards.push({ type: type, name: cfg.name, code: giftCode, time: timeNow });
+        updateUserDataUI();
+        saveUserToCloud();
+        fetchRewardStats();
+
+        showAlert("Đổi Quà Thành Công!", `Chúc mừng bạn đã đổi thành công <b>${cfg.name}</b>!<br>Mã quà tặng: <b class="num-clean text-tetGold">${giftCode}</b><br><i>Chụp màn hình gửi Admin để nhận thưởng nhé!</i>`);
+      } catch (e) {
+        showAlert("Lỗi kết nối", "Không thể kết nối máy chủ để xác nhận đổi quà.");
+      }
+    }
+  );
+}
+
+async function openProfileModal() {
+  if (!currentUser) return;
+  document.getElementById('profileModal').classList.remove('hidden');
+  document.getElementById('profileName').innerText = currentUser.name;
+  document.getElementById('profilePhone').innerText = currentUser.displayPhone || ("0" + currentUser.phone);
+  document.getElementById('profileRegTime').innerText = currentUser.regTime || "N/A";
+  document.getElementById('profileLastLogin').innerText = currentUser.lastLogin || "N/A";
+  document.getElementById('profileBanhCount').innerText = `${currentUser.banhChung} Bánh`;
+
+  const rList = currentUser.redeemedRewards || [];
+  const rEl = document.getElementById('profileRedeemedList');
+  if (rList.length === 0) {
+    rEl.innerHTML = '<span class="text-amber-200/70 italic">Bạn chưa đổi phần quà nào.</span>';
+  } else {
+    rEl.innerHTML = rList.map(r => `
+      <div class="bg-red-950/50 border border-tetGold/30 rounded-xl p-2 text-left flex justify-between items-center">
+        <div>
+          <div class="font-heading font-bold text-tetGold">${r.name}</div>
+          <div class="text-[10px] text-amber-200/70 num-clean">${r.time}</div>
+        </div>
+        <div class="num-clean font-bold text-xs text-white bg-red-900/80 px-2.5 py-1 rounded-lg border border-tetGold/30">${r.code}</div>
+      </div>
+    `).join('');
+  }
+
+  const lbEl = document.getElementById('leaderboardContent');
+  lbEl.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1"></i> Đang tính thứ hạng...';
+
+  try {
+    const res = await fetch(SCRIPT_URL, {
+      method: "POST",
+      body: JSON.stringify({ action: "getLeaderboard", phone: currentUser.phone })
+    });
+    const data = await res.json();
+    if (data.success) {
+      lbEl.innerHTML = `
+        <div class="text-base font-heading font-bold text-tetGold">Hạng <span class="num-clean">${data.rank}</span> / <span class="num-clean">${data.totalUsers}</span> người chơi</div>
+        <div class="text-[11px] text-amber-100/80 mt-1">Tiếp tục nấu thật nhiều bánh chưng để thăng hạng nhé!</div>
+      `;
+    } else {
+      lbEl.innerText = "Chưa có dữ liệu xếp hạng.";
+    }
+  } catch (e) {
+    lbEl.innerText = "Lỗi tải bảng xếp hạng.";
+  }
+}
+
+function closeProfileModal() {
+  document.getElementById('profileModal').classList.add('hidden');
+}
+
+function showAlert(title, descHtml) {
+  document.getElementById('alertIcon').innerHTML = '<i class="fa-solid fa-bell text-tetGold"></i>';
+  document.getElementById('alertTitle').innerText = title;
+  document.getElementById('alertDesc').innerHTML = descHtml;
+  document.getElementById('alertButtons').innerHTML = `
+    <button onclick="closeAlertModal()" class="w-full py-2.5 btn-gold-modern rounded-xl text-xs">Đóng</button>
+  `;
+  document.getElementById('alertModal').classList.remove('hidden');
+}
+
+function showConfirm(title, descHtml, onConfirmCallback) {
+  document.getElementById('alertIcon').innerHTML = '<i class="fa-solid fa-circle-question text-tetGold"></i>';
+  document.getElementById('alertTitle').innerText = title;
+  document.getElementById('alertDesc').innerHTML = descHtml;
+  document.getElementById('alertButtons').innerHTML = `
+    <button onclick="closeAlertModal()" class="flex-1 py-2.5 bg-slate-700 hover:bg-slate-600 text-white font-bold rounded-xl text-xs">Hủy</button>
+    <button id="btnConfirmAction" class="flex-1 py-2.5 btn-gold-modern rounded-xl text-xs">Xác nhận</button>
+  `;
+  document.getElementById('btnConfirmAction').onclick = () => {
+    closeAlertModal();
+    onConfirmCallback();
+  };
+  document.getElementById('alertModal').classList.remove('hidden');
+}
+
+function closeAlertModal() {
+  document.getElementById('alertModal').classList.add('hidden');
+}
+
+let isPlayingMusic = false;
+function toggleMusic() {
+  const music = document.getElementById('bgMusic');
+  const icon = document.getElementById('musicIcon');
+  if (music.paused) {
+    music.play().then(() => {
+      isPlayingMusic = true;
+      icon.className = "fa-solid fa-volume-high";
+    }).catch(() => {});
+  } else {
+    music.pause();
+    isPlayingMusic = false;
+    icon.className = "fa-solid fa-music";
+  }
+}
+document.addEventListener('click', () => {
+  const music = document.getElementById('bgMusic');
+  if (music && music.paused && !isPlayingMusic) {
+    music.play().then(() => {
+      isPlayingMusic = true;
+      document.getElementById('musicIcon').className = "fa-solid fa-volume-high";
+    }).catch(() => {});
+  }
+}, { once: true });
+
+const canvas = document.getElementById('canvasAmbience');
+const ctx = canvas.getContext('2d');
+let width, height;
+function resize() {
+  width = canvas.width = window.innerWidth;
+  height = canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resize);
+resize();
+
+class Petal {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * width;
+    this.y = -20;
+    this.size = Math.random() * 6 + 4;
+    this.speed = Math.random() * 1.2 + 0.6;
+    this.angle = Math.random() * 360;
+    this.spin = Math.random() * 2 - 1;
+    this.color = Math.random() > 0.3 ? '#ffb703' : '#ffcad4';
+  }
+  update() {
+    this.y += this.speed;
+    this.x += Math.sin(this.y / 60) * 0.8;
+    this.angle += this.spin;
+    if (this.y > height) this.reset();
+  }
+  draw() {
+    ctx.save();
+    ctx.translate(this.x, this.y);
+    ctx.rotate(this.angle * Math.PI / 180);
+    ctx.fillStyle = this.color;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, this.size, this.size / 2, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+}
+const petals = Array.from({ length: 28 }, () => new Petal());
+
+class FireworkParticle {
+  constructor(x, y, color) {
+    this.x = x;
+    this.y = y;
+    const angle = Math.random() * Math.PI * 2;
+    const speed = Math.random() * 5.5 + 1.5;
+    this.vx = Math.cos(angle) * speed;
+    this.vy = Math.sin(angle) * speed;
+    this.alpha = 1;
+    this.decay = Math.random() * 0.018 + 0.014;
+    this.color = color;
+    this.size = Math.random() * 2.5 + 1.5;
+  }
+  update() {
+    this.vx *= 0.96;
+    this.vy *= 0.96;
+    this.vy += 0.07;
+    this.x += this.vx;
+    this.y += this.vy;
+    this.alpha -= this.decay;
+  }
+  draw() {
+    if (this.alpha <= 0) return;
+    ctx.save();
+    ctx.globalAlpha = Math.max(0, this.alpha);
+    ctx.fillStyle = this.color;
+    ctx.shadowBlur = 8;
+    ctx.shadowColor = this.color;
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+let fireworkParticles = [];
+function createFireworkBurst(x, y) {
+  const colors = ['#ffd166', '#ffb703', '#ff4d6d', '#06d6a0', '#ffffff', '#fb8500'];
+  const burstColor = colors[Math.floor(Math.random() * colors.length)];
+  for (let i = 0; i < 48; i++) {
+    const color = Math.random() > 0.35 ? burstColor : colors[Math.floor(Math.random() * colors.length)];
+    fireworkParticles.push(new FireworkParticle(x, y, color));
+  }
+}
+
+function launchFireworks() {
+  const spots = [
+    { x: width * 0.28, y: height * 0.25 },
+    { x: width * 0.72, y: height * 0.28 },
+    { x: width * 0.50, y: height * 0.20 },
+    { x: width * 0.35, y: height * 0.40 },
+    { x: width * 0.65, y: height * 0.38 }
+  ];
+  spots.forEach((spot, index) => {
+    setTimeout(() => {
+      createFireworkBurst(spot.x, spot.y);
+    }, index * 240);
+  });
+}
+
+function animateCanvas() {
+  ctx.clearRect(0, 0, width, height);
+  petals.forEach(p => { p.update(); p.draw(); });
+  for (let i = fireworkParticles.length - 1; i >= 0; i--) {
+    const fp = fireworkParticles[i];
+    fp.update();
+    fp.draw();
+    if (fp.alpha <= 0) {
+      fireworkParticles.splice(i, 1);
+    }
+  }
+  requestAnimationFrame(animateCanvas);
+}
+</script>
+</body>
+</html>
